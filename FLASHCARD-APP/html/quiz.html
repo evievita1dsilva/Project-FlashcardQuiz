@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz - Flashcard App</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="deck.html" class="back-btn">← Back</a>
+    <h1 id="quizDeckTitle">Quiz</h1>
+  </header>
+
+  <main>
+    <div class="progress">
+      <span id="cardProgress">Card 1 of 5</span>
+    </div>
+    <div class="flip-card" id="flipCard">
+      <div class="flip-card-inner" id="flipCardInner">
+        <div class="flip-card-front">
+          <p id="questionText">Question goes here</p>
+        </div>
+        <div class="flip-card-back">
+          <p id="answerText">Answer goes here</p>
+        </div>
+      </div>
+    </div>
+    <p class="flip-hint">👆 Click card to flip</p>
+
+    <div class="answer-btns" id="answerBtns">
+      <button class="wrong-btn" id="wrongBtn">✗ Wrong</button>
+      <button class="correct-btn" id="correctBtn">✓ Correct</button>
+    </div>
+
+    <div class="score-summary" id="scoreSummary" style="display:none;">
+      <h2>🎉 Quiz Complete!</h2>
+      <p id="scoreText"></p>
+      <button id="retryBtn">🔁 Retry</button>
+    </div>
+
+    <div class="wrong-answers" id="wrongAnswers" style="display:none;">
+      <h3> Cards You Got Wrong</h3>
+      <div id="wrongList"></div>
+      <a href="index.html"><button>← Back to Home</button></a>
+    </div>
+
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
